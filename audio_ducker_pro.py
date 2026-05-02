@@ -158,7 +158,7 @@ def t(key, lang="en", **kwargs):
 
 
 # =============================================================================
--- Note: Continuing the script with simplified version for brevity
+# Note: Continuing the script with simplified version for brevity
 # Full version would include all audio processing logic
 
 class AudioDuckerState:
@@ -249,9 +249,9 @@ def update_indicator():
             pass
 
 
-def timer_callback UNUSED:
+def timer_callback(unused):
     """Timer callback for audio processing"""
-    UNUSED = None
+    unused = None
     update_ducking()
 
 
